@@ -1,0 +1,83 @@
+{
+  "version": 9,
+  "updatedAt": "2026-12-17T05:38:35.111Z",
+  "lastWriter": "sheet",
+  "pendingSheetSync": false,
+  "units": [
+    "m³",
+    "kg",
+    "tấn",
+    "m",
+    "m²",
+    "cái",
+    "tấm",
+    "bộ"
+  ],
+  "nodes": [
+    {
+      "id": "CAT-4L7EH69",
+      "parentId": null,
+      "type": "category",
+      "name": "BESS"
+    },
+    {
+      "id": "CAT-4LDD677",
+      "parentId": null,
+      "type": "category",
+      "name": "NHÀ MÁY"
+    },
+    {
+      "id": "CAT-4LMGE15",
+      "parentId": "CAT-4L7EH69",
+      "type": "category",
+      "name": "Trạm STS"
+    },
+    {
+      "id": "CAT-4M3KI55",
+      "parentId": "CAT-4LMGE15",
+      "type": "category",
+      "name": "Trạm T01"
+    },
+    {
+      "id": "ITM-4MP6Y73",
+      "parentId": "CAT-4M3KI55",
+      "type": "item",
+      "name": "Gia công cốt thép",
+      "unit": "kg",
+      "boq": 500,
+      "variation": 0,
+      "openingQty": 200
+    },
+    {
+      "id": "ITM-4NLYQ95",
+      "parentId": "CAT-4M3KI55",
+      "type": "item",
+      "name": "Bê tông lót - B7.5",
+      "unit": "m³",
+      "boq": 5,
+      "variation": 0,
+      "openingQty": 1.4
+    },
+    {
+      "id": "ITM-4O6K655",
+      "parentId": "CAT-4M3KI55",
+      "type": "item",
+      "name": "Bê tông - B20",
+      "unit": "m³",
+      "boq": 18,
+      "variation": 0,
+      "openingQty": 3
+    }
+  ],
+  "entries": [
+    {
+      "id": "ENT-4PB0660",
+      "date": "2026-12-17",
+      "categoryId": "CAT-4M3KI55",
+      "itemId": "ITM-4MP6Y73",
+      "qty": 10,
+      "note": "Đang test",
+      "sheetUpdatedAt": "2026-12-17T05:38:35.111Z"
+    }
+  ]
+}
