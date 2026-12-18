@@ -1,6 +1,6 @@
 {
-  "version": 10,
-  "updatedAt": "2026-12-17T05:43:11.258Z",
+  "version": 11,
+  "updatedAt": "2026-12-18T02:48:35.829Z",
   "lastWriter": "sheet",
   "pendingSheetSync": false,
   "units": [
@@ -67,6 +67,12 @@
       "boq": 18,
       "variation": 0,
       "openingQty": 3
+    },
+    {
+      "id": "CAT-E2KRY31",
+      "parentId": null,
+      "type": "category",
+      "name": "Trạm T02"
     }
   ],
   "entries": [
