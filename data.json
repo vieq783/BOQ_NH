@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "updatedAt": "2026-12-18T02:48:35.829Z",
+  "version": 12,
+  "updatedAt": "2026-12-18T13:59:45.387Z",
   "lastWriter": "sheet",
   "pendingSheetSync": false,
   "units": [
@@ -73,6 +73,12 @@
       "parentId": null,
       "type": "category",
       "name": "Trạm T02"
+    },
+    {
+      "id": "CAT-21OUZ72",
+      "parentId": null,
+      "type": "category",
+      "name": "Mương cáp"
     }
   ],
   "entries": [
