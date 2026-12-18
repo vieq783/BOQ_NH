@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "updatedAt": "2026-12-18T13:59:45.387Z",
+  "version": 17,
+  "updatedAt": "2026-12-18T14:03:25.929Z",
   "lastWriter": "sheet",
   "pendingSheetSync": false,
   "units": [
@@ -79,6 +79,32 @@
       "parentId": null,
       "type": "category",
       "name": "Mương cáp"
+    },
+    {
+      "id": "CAT-221P068",
+      "parentId": null,
+      "type": "category",
+      "name": "ádasdadas"
+    },
+    {
+      "id": "ITM-225Q996",
+      "parentId": "CAT-221P068",
+      "type": "item",
+      "name": "dsfhksdf",
+      "unit": "m³",
+      "boq": 800,
+      "variation": 15,
+      "openingQty": 500
+    },
+    {
+      "id": "ITM-22AOF33",
+      "parentId": "ITM-225Q996",
+      "type": "item",
+      "name": "ádasd",
+      "unit": "m³",
+      "boq": 0,
+      "variation": 0,
+      "openingQty": 0
     }
   ],
   "entries": [
@@ -90,6 +116,15 @@
       "qty": 10,
       "note": "Đang test",
       "sheetUpdatedAt": "2026-12-17T05:38:35.111Z"
+    },
+    {
+      "id": "ENT-258PK35",
+      "date": "2026-12-18",
+      "categoryId": "CAT-4M3KI55",
+      "itemId": "ITM-4MP6Y73",
+      "qty": 500,
+      "note": "",
+      "sheetUpdatedAt": "2026-12-18T14:02:31.125Z"
     }
   ]
 }
